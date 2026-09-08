@@ -119,6 +119,8 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 ## Data generation
 * [jsonymize](https://github.com/cameronhunter/jsonymize) - Reads data from standard input, anonymizes, then writes to standard output.
 * [dyson](https://github.com/webpro/dyson) - Server for dynamic, fake JSON. (node.js)
+* [Markdown Table Generator](https://samtoolkit.com/tools/markdown-table-generator) - Paste CSV and get a formatted Markdown table.
+* [Fake Data Generator (India)](https://samtoolkit.com/tools/fake-data-generator) - Generate sample data for India-specific fields such as PAN and GSTIN.
 
 ## Differencing
 * [JSONPatch](https://jsonpatch.com/) - A format for describing changes to a document.
